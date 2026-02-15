@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benji's PCs | Custom Gaming & Performance Computers</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  color: #111;
+}
+
+header {
+  background: #0f172a;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #22c55e;
+  font-size: 1.8rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #22c55e;
+}
+
+.hero {
+  padding: 100px 8%;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+  color: #d1d5db;
+}
+
+.btn {
+  background: #22c55e;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #16a34a;
+}
+
+.section {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.section h3 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  width: 320px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h4 {
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.price {
+  font-size: 1.5rem;
+  color: #22c55e;
+  margin-bottom: 15px;
+}
+
+.features {
+  list-style: none;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.features li {
+  margin-bottom: 8px;
+}
+
+.testimonials {
+  background: #f1f5f9;
+}
+
+.testimonial {
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+}
+
+footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Benji's PCs</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#builds">Builds</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Custom Built. Professionally Tested. Built to Win.</h2>
+    <p>High-performance gaming and productivity PCs tailored to your needs. No shortcuts. No cheap parts. Just clean, powerful builds.</p>
+    <button class="btn">Get a Free Quote</button>
+  </div>
+</section>
+
+<section class="section" id="builds">
+  <h3>Our Builds</h3>
+  <div class="cards">
+    <div class="card">
+      <h4>Starter Gaming PC</h4>
+      <div class="price">$899+</div>
+      <ul class="features">
+        <li>✔ 16GB RAM</li>
+        <li>✔ 1TB SSD</li>
+        <li>✔ GTX / RX Graphics</li>
+        <li>✔ Perfect for 1080p Gaming</li>
+      </ul>
+      <button class="btn">Request Build</button>
+    </div>
+
+    <div class="card">
+      <h4>Pro Performance PC</h4>
+      <div class="price">$1,499+</div>
+      <ul class="features">
+        <li>✔ 32GB RAM</li>
+        <li>✔ NVMe SSD</li>
+        <li>✔ RTX Graphics</li>
+        <li>✔ High FPS Competitive Gaming</li>
+      </ul>
+      <button class="btn">Request Build</button>
+    </div>
+
+    <div class="card">
+      <h4>Creator / Streaming PC</h4>
+      <div class="price">$1,999+</div>
+      <ul class="features">
+        <li>✔ 64GB RAM</li>
+        <li>✔ High-End CPU</li>
+        <li>✔ RTX 40 Series</li>
+        <li>✔ 4K Editing & Streaming Ready</li>
+      </ul>
+      <button class="btn">Request Build</button>
+    </div>
+  </div>
+</section>
+
+<section class="section testimonials" id="reviews">
+  <h3>What Customers Say</h3>
+  <div class="testimonial">
+    <p>"Benji built my PC and it runs Fortnite at 240 FPS easily. Super clean wiring and great communication!"</p>
+    <strong>- Happy Customer</strong>
+  </div>
+  <div class="testimonial">
+    <p>"Professional service and fast turnaround. Highly recommend Benji's PCs."</p>
+    <strong>- Local Client</strong>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h3>Contact Benji's PCs</h3>
+  <p>Email: contact@benjipcs.com</p>
+  <p>Instagram: @benjipcs</p>
+</section>
+
+<footer>
+  <p>© 2026 Benji's PCs. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
